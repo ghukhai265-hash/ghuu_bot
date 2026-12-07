@@ -12,7 +12,7 @@
   "antiInbox": false,
   "language": "en",
   "notesLanguage": "change to your language with ISO 639-1 code, available languages: vi (Vietnamese), en (English)",
-  "nickNameBot": "NKX 💀",
+  "nickNameBot": "Ridh's Asist 🌪️",
   "prefix": "~",
   "noprefix": {
     "enable": false,
@@ -27,7 +27,7 @@
     "ignoreCommand": []
   },
   "adminBot": [
-    "61588057525081"
+    "61595452016831"
   ],
   "whiteListMode": {
     "enable": false,
